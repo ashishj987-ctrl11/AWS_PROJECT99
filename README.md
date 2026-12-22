@@ -54,7 +54,7 @@ flowchart TB
     end
     ```
 
-## 3. Core AWS Concepts & Networking Theory
+### 3. Core AWS Concepts & Networking Theory
 
 ### A. VPC & CIDR Subnetting (`10.0.0.0/16`)
 * **Theory:** A Virtual Private Cloud (VPC) is an isolated software-defined network inside AWS. Using RFC-1918 private IP space (`10.0.0.0/16` provides $2^{16} = 65,536$ IP addresses), we divide the network into smaller CIDR blocks across multiple Availability Zones (`us-east-1a` and `us-east-1b`).
