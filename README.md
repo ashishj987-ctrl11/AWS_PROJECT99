@@ -53,7 +53,6 @@ flowchart TB
         NAT2 --> IGW
     end
     ```
----
 
 ## 3. Core AWS Concepts & Networking Theory
 
