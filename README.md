@@ -1,5 +1,5 @@
 ### Live Deployment Preview
-![AWS Production VPC Live Demo](./live-demo.png)
+![AWS Production VPC Live Demo]
 
 <img width="1486" height="1025" alt="image" src="https://github.com/user-attachments/assets/3406dba4-82d9-49f6-9f3c-5dd9f4aba041" />
 
